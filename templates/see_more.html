@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+    {% block content %}
+
+        <div style="background-color: #6B8E23; width: 100%; padding: 60px 0;">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <h1 class="fw-bold text-white">Some Tips</h1>
+                </div>
+
+                <div class="card shadow-lg p-4 rounded-4">
+                    <ul class="list-group list-group-flush">
+
+                        {% for p in quotes %}
+
+                            <li class="list-group-item fs-5 py-3">
+                                {{ p }}
+                            </li>
+
+                        {% endfor %}
+
+                    </ul>
+                </div>
+
+                <div class="text-center mt-4">
+
+                    <a href="{{ url_for('about') }}"
+                        class="btn px-4 py-2 rounded-pill text-white"
+                        style="background-color: #6B8E23; border: 2px solid white;">
+                        Back
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    {% endblock %}

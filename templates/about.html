@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+    {% block content %}
+        <header class="masthead text-white text-center" style="background-color: #6B8E23; padding: 6rem 0;">
+            <div class="container d-flex align-items-center flex-column">
+
+                        <h2 class="page-section-heading text-center text-uppercase text-white">Check me out</h2>
+
+                        <div class="divider-custom divider-light">
+                            <div class="divider-custom-line"></div>
+                            <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+                            <div class="divider-custom-line"></div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-lg-4 ms-auto">
+
+                                <p class="lead">At the end, what truly matter is 'self love' in it's entirety inorder to coexist sanely with others.</p>
+
+                            </div>
+
+                            <div class="col-lg-4 me-auto">
+
+                                <p class="lead">We all have the sole responsibility for a better tomorrow!</p>
+
+                            </div>
+
+                            <div>
+
+                                <a class="btn btn-l btn-outline-light" href="{{ url_for('see_more') }}">See more</a>
+
+                            </div>
+                        </div>
+                </div>
+          </header>
+
+    {% endblock %}

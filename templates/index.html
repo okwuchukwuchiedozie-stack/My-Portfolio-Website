@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+    {% block content %}
+
+        <header class="masthead text-white text-center" style="background-color: #6B8E23; padding: 6rem 0;">
+
+            <div class="container d-flex flex-column align-items-center justify-content-center">
+
+                <img class="oval mb-4" src="{{ url_for('static', filename='assets/Mua.jpg') }}" alt="Your Avatar" style="width:150px; height:150px; object-fit:cover; border-radius:50%;" />
+
+                <h2 class="masthead-heading mb-3">Welcome...💡</h2>
+
+                <ul>
+                    <li class="lead mb-4" style="max-width:600px;">
+                        I am C.O.R, a Python Programmer. It has been my ernest desire to see the world digitally through various innovations across all sectors. With technology, the world becomes environmentally friendlier.
+                    </li>
+
+                    <li class="lead mb-4" style="max-width:600px;">
+                        Glance through my latest projects on <a href="https://github.com/yourusername" target="_blank" style="color:#ffffff; text-decoration:underline;">GitHub</a> and see what I can assist you with.
+                    </li>
+
+                </ul>
+                <div>
+                    <a class="btn btn-light btn-lg" href="https://github.com/yourusername" target="_blank" role="button">
+                        View My GitHub 💻
+                    </a>
+                </div>
+            </div>
+
+        </header>
+
+    {% endblock %}
+

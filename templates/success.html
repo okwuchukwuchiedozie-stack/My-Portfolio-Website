@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-5 text-center">
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            {% for category, message in messages %}
+                <div class="alert alert-{{ category }} alert-dismissible fade show fs-5" role="alert">
+                    {{ message }}
+                </div>
+            {% endfor %}
+        {% endif %}
+    {% endwith %}
+
+    <p class="mt-4 text-muted">Redirecting to home...</p>
+</div>
+
+<script>
+    setTimeout(function () {
+        window.location.href = "{{ url_for('home') }}";
+    }, 5000);
+</script>
+{% endblock %}

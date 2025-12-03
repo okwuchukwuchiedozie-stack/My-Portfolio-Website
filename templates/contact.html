@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% from 'bootstrap5/form.html' import render_form %}
+
+    {% block content %}
+
+        <main class="flex-grow-1" style="padding-top: 100px; padding-bottom: 60px;">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-10 col-lg-8">
+                        <div class="card shadow-sm p-4" style="border-radius: 12px; border: 1px solid #556B2F;">
+                            <h2 class="text-center mb-4" style="color: #556B2F;">Get in Touch</h2>
+
+                            {{ render_form(form) }}
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <style>
+            .form-control {
+                border-radius: 8px;
+                border: 1px solid #556B2F;
+                padding: 10px 12px;
+                transition: 0.3s;
+            }
+
+            .form-control:focus {
+                border-color: #6B8E23;
+                box-shadow: 0 0 8px rgba(107, 142, 35, 0.4);
+            }
+
+            .btn-primary {
+                background-color: #556B2F;
+                border-color: #556B2F;
+                border-radius: 8px;
+                padding: 10px 20px;
+                transition: 0.3s;
+            }
+
+            .btn-primary:hover {
+                background-color: #6B8E23;
+                border-color: #6B8E23;
+            }
+
+            label {
+                font-weight: 600;
+                color: #333;
+            }
+        </style>
+
+    {% endblock %}
+
+
