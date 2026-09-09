@@ -69,13 +69,3 @@ Then run:
 ```bash
 python main.py
 ```
-
-## Status
-
-This project is currently under development and is **not deployed yet**.
-
-## Author
-
-**Okwuchukwu Chiedozie**
-
-* GitHub: https://github.com/okwuchukwuchiedozie-stack
